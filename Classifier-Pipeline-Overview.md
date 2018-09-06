@@ -25,7 +25,7 @@ This document details the process of training a classification model using the C
 * Scripts have been tested with Python 3.6, and TensorFlow 1.8, but should work on Python 3.5+ and TensorFlow 1.5+.
 * [optional] MPEG4 export requires [FFMPEG](https://www.ffmpeg.org/) to be installed
 * [optional] Blosc compression requires pytables to be installed (see this [post](https://github.com/saulpw/visidata/issues/121))
-* Training takes a few hours on a GTX1070 on a dataset of approximately 29,0000 segments.
+* Training takes a few hours on a GTX1070 on a dataset of approximately 29,000 segments.
 * Models are trained with the Adam optimizer, with learning rate 1e-4, and for 30 epochs.
 * The model used as a recurrent convolutional neural network, using a 5 layer convnet connected to LSTM units.
 * Dataset currently contains 6 classes (bird, false-positive, hedgehog, possum, rat, stoat), with approximately 29,0000 segments. 
